@@ -42,7 +42,7 @@ Set `HOST` or `PORT` to serve somewhere other than `127.0.0.1:4176`.
 
 ## Status
 
-v0.1 is a local web prototype. It records events from its own page and imports saved sessions and reports, but it doesn't capture other tabs, screen video or live browser traffic yet. A browser extension that does is next, along with Playwright reproduction scripts.
+v0.1 is a local web prototype. It records events from its own page and imports saved sessions and reports, but it does not capture other tabs, screen video or live browser traffic yet. A browser extension that does is next, along with Playwright reproduction scripts.
 
 ## Development
 

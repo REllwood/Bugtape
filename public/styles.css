@@ -236,6 +236,10 @@ textarea {
   text-transform: uppercase;
 }
 
+.timeline li > span {
+  overflow-wrap: anywhere;
+}
+
 .remove-event {
   white-space: nowrap;
 }
@@ -301,6 +305,17 @@ textarea {
   }
 }
 
+@media (max-width: 1100px) {
+  .timeline li {
+    grid-template-columns: 5rem 1fr;
+  }
+
+  .timeline li > span,
+  .remove-event {
+    grid-column: 2;
+  }
+}
+
 @media (max-width: 800px) {
   .app-header {
     align-items: start;
@@ -318,10 +333,6 @@ textarea {
   .capture-desk,
   .review-desk {
     border-right: 0;
-  }
-
-  .timeline li {
-    grid-template-columns: 5rem 1fr;
   }
 }
 
